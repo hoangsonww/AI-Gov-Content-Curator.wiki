@@ -248,12 +248,6 @@ The **Backend** is responsible for storing articles and serving them via RESTful
 - **Newsletter Subscription:**  
   Users can subscribe to a newsletter for daily updates on the latest articles. This feature is integrated with a third-party service (Resend) for managing subscriptions and sending emails.
 
-### Backend Swagger API Documentation
-
-<p align="center">
-  <img src="frontend/img/swagger.png" alt="Backend Swagger API Documentation" width="100%">
-</p>
-
 ### Prerequisites & Installation (Backend)
 
 > Note: Instead of installing the node modules separately, you can run `npm install` in the root directory to install dependencies for all components.
